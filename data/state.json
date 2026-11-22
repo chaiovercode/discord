@@ -70,19 +70,29 @@
       "https://www.bbc.co.uk/news/articles/cm9w9p4geke8o?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/news/articles/cvze7de86pk3o?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/news/articles/cxnv4zvmdy0jo?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/news/articles/cx8dv4327dnpo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cx8dv4327dnpo?at_medium=RSS&at_campaign=rss",
+      "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
+      "https://techcrunch.com/2026/11/21/trump-says-reported-fbi-database-hack-is-not-good/",
+      "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
+      "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
+      "https://techcrunch.com/2026/11/21/alaska-your-next-governor-is-a-wikipedia-nerd/",
+      "https://www.bbc.co.uk/news/articles/cw3dgk29d37no?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/c8e39qk5vrpdo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cw8dvg5pgm0eo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/ckz749ey0r75o?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/ck4g174n020eo?at_medium=RSS&at_campaign=rss"
     ],
     "headlines": [
-      "Chinese hackers deploy AI agents to exploit zero‑day",
-      "Google adds AI chat history to search page, removes button",
-      "Google will discontinue Assistant on smart speakers in 2025",
-      "Transcription firm leaks police interview data online",
-      "Researcher plants canaries in AI supply chain, finds privacy breach",
-      "India concludes Quad, ASEAN, East Asia summits in Manila",
-      "US and Israel weigh new joint strike on Iran",
-      "Indian sentenced to 19 years for US Sikh leader murder plot",
-      "Russian missiles land in Poland, NATO warns of escalation",
-      "FSSAI suspends licences of four Hyderabad eateries"
+      "Signal blocks screenshot function on Android and iOS",
+      "UN fails to agree on rules for lethal autonomous weapons",
+      "US FBI and USDA networks confirmed breached by unknown actors",
+      "AWS suffers regional outage affecting EC2 and S3 services",
+      "Nvidia posts mixed earnings, AI chip demand exceeds supply",
+      "India-EU free trade pact expected to be signed Dec 16",
+      "Drone strike hits Kyiv region building, 14 missing",
+      "Russia-bound cargo ship still ablaze after drone attack",
+      "Fire at Indonesian candy factory kills three, 36 missing",
+      "Saudi coalition intercepts Houthi missile in western Saudi region"
     ]
   },
   "resources": {
@@ -107,7 +117,9 @@
       "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
       "https://eaj.no/posts/open-graph-images-with-typst/",
       "https://savyasacheejha.com/posts/why-odhcpd/",
-      "https://eugeneyan.com/writing/public-evals"
+      "https://eugeneyan.com/writing/public-evals",
+      "https://zerodha.tech/blog/high-performance-distributed-blob-storage/",
+      "https://huggingface.co/blog/harness-adapters-at-scale"
     ]
   },
   "india-match": {
