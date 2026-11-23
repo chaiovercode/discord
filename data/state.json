@@ -80,19 +80,29 @@
       "https://www.bbc.co.uk/news/articles/c8e39qk5vrpdo?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/news/articles/cw8dvg5pgm0eo?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/news/articles/ckz749ey0r75o?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/news/articles/ck4g174n020eo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/ck4g174n020eo?at_medium=RSS&at_campaign=rss",
+      "https://techcrunch.com/2026/11/22/you-can-see-everything-has-made-more-than-100m-worldwide/",
+      "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
+      "https://techcrunch.com/2026/11/22/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
+      "https://techcrunch.com/2026/11/22/techcrunch-mobility-a-b-testing-robots-vs-humans/",
+      "https://www.bbc.co.uk/news/articles/c6vg29g7dlyno?at_medium=RSS&at_campaign=rss",
+      "https://www.aljazeera.com/news/2026/11/23/iran-says-it-will-use-all-available-means-to-counter-us-blockade?traffic_source=rss",
+      "https://www.npr.org/2026/11/22/nx-s1-6050236/ukraine-war-spilling-into-nato-territory",
+      "https://www.thehindu.com/news/national/modis-canada-visit-is-set-to-move-ties-in-a-new-direction-vina-nadjibulla/article71734232.ece",
+      "https://www.thehindu.com/news/international/bangladesh-garment-makers-eye-15-wage-hike-far-short-of-workers-demand/article71734242.ece"
     ],
     "headlines": [
-      "Signal blocks screenshot function on Android and iOS",
-      "UN fails to agree on rules for lethal autonomous weapons",
-      "US FBI and USDA networks confirmed breached by unknown actors",
-      "AWS suffers regional outage affecting EC2 and S3 services",
-      "Nvidia posts mixed earnings, AI chip demand exceeds supply",
-      "India-EU free trade pact expected to be signed Dec 16",
-      "Drone strike hits Kyiv region building, 14 missing",
-      "Russia-bound cargo ship still ablaze after drone attack",
-      "Fire at Indonesian candy factory kills three, 36 missing",
-      "Saudi coalition intercepts Houthi missile in western Saudi region"
+      "OpenAI chief scientist calls for AI development speed limit",
+      "Nvidia chips enable new brain‑computer interface prototypes",
+      "Oregon, Virginia sue SpaceX over Grok deepfake generation",
+      "GLM‑5.4 Loop Transformer released for generalized coding tasks",
+      "Docker launches trust‑focused runtime for secure container execution",
+      "Democrats secure largest House majority since 1992",
+      "Iran vows to use all means against US naval blockade",
+      "Ukraine conflict reaches NATO territory, officials warn",
+      "Modi's Canada visit aims to reshape bilateral ties",
+      "Bangladesh garment makers seek 15% wage increase"
     ]
   },
   "resources": {
@@ -119,7 +129,8 @@
       "https://savyasacheejha.com/posts/why-odhcpd/",
       "https://eugeneyan.com/writing/public-evals",
       "https://zerodha.tech/blog/high-performance-distributed-blob-storage/",
-      "https://huggingface.co/blog/harness-adapters-at-scale"
+      "https://huggingface.co/blog/harness-adapters-at-scale",
+      "https://martinfowler.com/articles/data-contracts.html"
     ]
   },
   "india-match": {
