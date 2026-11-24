@@ -90,19 +90,29 @@
       "https://www.aljazeera.com/news/2026/11/23/iran-says-it-will-use-all-available-means-to-counter-us-blockade?traffic_source=rss",
       "https://www.npr.org/2026/11/22/nx-s1-6050236/ukraine-war-spilling-into-nato-territory",
       "https://www.thehindu.com/news/national/modis-canada-visit-is-set-to-move-ties-in-a-new-direction-vina-nadjibulla/article71734232.ece",
-      "https://www.thehindu.com/news/international/bangladesh-garment-makers-eye-15-wage-hike-far-short-of-workers-demand/article71734242.ece"
+      "https://www.thehindu.com/news/international/bangladesh-garment-makers-eye-15-wage-hike-far-short-of-workers-demand/article71734242.ece",
+      "https://techcrunch.com/2026/11/23/figma-employee-sues-alleging-company-forced-her-to-confront-harassers/",
+      "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
+      "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+      "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
+      "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
+      "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cjqlq2n4np7do?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cm78270l4z7no?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss"
     ],
     "headlines": [
-      "OpenAI chief scientist calls for AI development speed limit",
-      "Nvidia chips enable new brain‑computer interface prototypes",
-      "Oregon, Virginia sue SpaceX over Grok deepfake generation",
-      "GLM‑5.4 Loop Transformer released for generalized coding tasks",
-      "Docker launches trust‑focused runtime for secure container execution",
-      "Democrats secure largest House majority since 1992",
-      "Iran vows to use all means against US naval blockade",
-      "Ukraine conflict reaches NATO territory, officials warn",
-      "Modi's Canada visit aims to reshape bilateral ties",
-      "Bangladesh garment makers seek 15% wage increase"
+      "Anthropic releases Claude Ship for autonomous code review",
+      "Google Search AI Mode adds Drive and Wallet integration",
+      "Amazon reports AI agents exploited a zero‑day vulnerability",
+      "EU commission confirms AI‑aided theft of personal data",
+      "UK government funds AI defense startup for virtual training",
+      "Hormuz oil traffic falls 40% amid Iran tanker attacks",
+      "New Nepal PM aims for closer ties with India despite dispute",
+      "Brazil, India boost strategic ties amid shifting global order",
+      "Cyclone Akvan: 7 fishermen missing off Andhra, navy rescues",
+      "Israeli air strike kills senior Hamas security chief in Gaza"
     ]
   },
   "resources": {
@@ -130,7 +140,10 @@
       "https://eugeneyan.com/writing/public-evals",
       "https://zerodha.tech/blog/high-performance-distributed-blob-storage/",
       "https://huggingface.co/blog/harness-adapters-at-scale",
-      "https://martinfowler.com/articles/data-contracts.html"
+      "https://martinfowler.com/articles/data-contracts.html",
+      "https://blog.master.dev/the-compacting-sidebar-blues/",
+      "https://blog.bytebytego.com/p/doordash-dispatch-building-a-lightning",
+      "https://huggingface.co/blog/agentic-evals"
     ]
   },
   "india-match": {
