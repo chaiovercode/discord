@@ -110,19 +110,29 @@
       "https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/news/articles/cq4gn6gj3z37o?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/news/articles/ckp80mjr9emyo?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
+      "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
+      "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
+      "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/",
+      "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+      "https://www.bbc.co.uk/news/articles/c9gklryvj24do?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/crx209kwk4kzo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cmly7jve72r2o?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cwg7l5ve251ko?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/c61wr87wyg5wo?at_medium=RSS&at_campaign=rss"
     ],
     "headlines": [
-      "Microsoft reports major Outlook and Exchange Online outage",
-      "UK cyber agency warns AI-driven attacks expose security gaps",
-      "New benchmark shows AI agents falter on daily tasks",
-      "AI breakthroughs could reshape theoretical physics research",
-      "Jury convicts Huawei of stealing US trade secrets",
-      "Russia reports nearly 500,000 military deaths in Ukraine war",
-      "India's food inflation widens, hitting household budgets",
-      "U.S. to unveil tariffs on trading partners, India included",
-      "Two Indians injured in Houthi missile strike on Riyadh tower",
-      "Indian Navy searches for seven missing fishermen off Andhra"
+      "FCC approves SpaceX plan for AI data center satellites",
+      "OpenAI merges ChatGPT and Work, adds usage limits for heavy users",
+      "1Password reports breach of internal systems, passwords remain safe",
+      "State AGs challenge Character.AI plan to sell users' private chats",
+      "Google files patent for AI‑generated custom video feeds",
+      "China says India border situation remains generally stable",
+      "Myanmar rejects key parts of ICJ genocide ruling",
+      "Oil prices rise as Iran and Houthis heighten threats",
+      "Indians continue to be drawn into Russia's Ukraine war",
+      "Experts say US tariffs pose limited risk to India"
     ]
   },
   "resources": {
@@ -156,7 +166,10 @@
       "https://huggingface.co/blog/agentic-evals",
       "https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/",
       "https://progrium.xyz/articles/2026/single-binary-postgres",
-      "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance"
+      "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
+      "https://www.zachleat.com/web/npm-audit-report/",
+      "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
     ]
   },
   "india-match": {
@@ -171,7 +184,8 @@
       60
     ],
     "Dune: Part Three": [
-      60
+      60,
+      7
     ],
     "King (2026 film)": [
       60
