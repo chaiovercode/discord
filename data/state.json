@@ -130,19 +130,29 @@
       "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/sport/football/articles/c69q8y5x03ywo?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/news/articles/crkgvjy7q83wo?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
+      "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
+      "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+      "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
+      "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
+      "https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
+      "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss"
     ],
     "headlines": [
-      "Nvidia pauses server chip shipments to Southeast Asia",
-      "Google to require Android developers to publish physical address",
-      "AWS adds virtual iPhone and Android devices to cloud",
-      "Optical gear shortages delay AI network upgrades up to 18 months",
-      "UK social security services offline after cyber incident",
-      "India busts cyber‑fraud and trafficking ring, rescues 164",
-      "Bangladesh PM Hasina's return plan strains ties with India",
-      "Zelensky slams Trump‑Putin friendship in BBC interview",
-      "EU official says India and EU should deepen cooperation",
-      "Pakistan to host Saudi‑Turkey defence talks"
+      "UK government rejects AI datacenter consultation",
+      "Google announces DeepCrossAttention speeds training 3×",
+      "Fleetlayer released for scaling AI agents across machines",
+      "Unkernel and Trynix demo computing platform aimed at 2035",
+      "Quantum computing highlighted at Chicago supercomputer expo",
+      "Explosion at Afghan school kills 10, injures 100+",
+      "Israeli strike kills two MSF staff at Gaza clinic",
+      "India and Denmark sign five‑year green strategic partnership",
+      "India's delimitation bill passes Lok Sabha, sparks opposition",
+      "Saudi coalition, Houthis strike each other's capitals"
     ]
   },
   "resources": {
@@ -182,7 +192,10 @@
       "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
       "https://fzakaria.com/2026/11/25/browser-tabs-as-a-container-runtime",
       "https://blog.bytebytego.com/p/the-life-of-a-database-row-what-really",
-      "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+      "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "https://datastar-instant-intent.ndyg.cross.stream/corrosive/",
+      "https://mastodon.social/@pervognsen/117668394962974183",
+      "https://blainehansen.me/post/mainstream-verifiable-language/"
     ]
   },
   "india-match": {
