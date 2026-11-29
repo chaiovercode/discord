@@ -140,19 +140,29 @@
       "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
+      "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss"
     ],
     "headlines": [
-      "UK government rejects AI datacenter consultation",
-      "Google announces DeepCrossAttention speeds training 3×",
-      "Fleetlayer released for scaling AI agents across machines",
-      "Unkernel and Trynix demo computing platform aimed at 2035",
-      "Quantum computing highlighted at Chicago supercomputer expo",
-      "Explosion at Afghan school kills 10, injures 100+",
-      "Israeli strike kills two MSF staff at Gaza clinic",
-      "India and Denmark sign five‑year green strategic partnership",
-      "India's delimitation bill passes Lok Sabha, sparks opposition",
-      "Saudi coalition, Houthis strike each other's capitals"
+      "Iran used Starlink for military ops against US",
+      "Anthropic denies Claude trained to sabotage work",
+      "OpenAI files countersuit against Apple over vendor pressure",
+      "Sakana AI CEO says models serve Japan's industrial security",
+      "Google Antigravity ACP custom-agent uses fourfold token quota",
+      "Israeli rivals meet to form unity government",
+      "Spain votes in snap election with far‑right surge",
+      "Pakistan deploys troops to Saudi Arabia amid Houthi threat",
+      "Russian air strikes kill three in Ukraine, village claimed captured",
+      "UK work and pensions department hit by cyberattack"
     ]
   },
   "resources": {
@@ -195,7 +205,10 @@
       "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "https://datastar-instant-intent.ndyg.cross.stream/corrosive/",
       "https://mastodon.social/@pervognsen/117668394962974183",
-      "https://blainehansen.me/post/mainstream-verifiable-language/"
+      "https://blainehansen.me/post/mainstream-verifiable-language/",
+      "https://patrickbrosset.com/articles/2026-11-25-the-beauty-of-css-mixins/",
+      "https://aerogramme.deuxfleurs.fr/blog/2026-quality-imap-part-2/",
+      "https://huggingface.co/blog/video-trainium3"
     ]
   },
   "india-match": {
