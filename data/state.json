@@ -160,19 +160,29 @@
       "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+      "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
     ],
     "headlines": [
-      "Amazon unveils AI‑native Docs, Sheets and Slides",
-      "Nvidia CEO Jensen Huang to testify before Congress",
-      "MIT Tech Review: AI prediction models reach new accuracy",
-      "SKA project reaches 2 petaflops, aims for 50 petaflops",
-      "UK awards Fujitsu £9.5 M to extend police tech contract",
-      "India revives delimitation bill to add parliamentary seats",
-      "India-EU trade deal expected to sign on Dec 16",
-      "Myanmar military strikes kill dozens in Rakhine, Kayah",
-      "North Korea's Kim Jong Un to visit China in state visit",
-      "Bottled water scandal highlights India's safe drinking water woes"
+      "SpaceX plans $19 billion yearly chip launches",
+      "Amazon unveils open‑weight AI model Ergo",
+      "Google plans AI‑driven overhaul of Search",
+      "CISA alerts to widespread AI attacks on US agencies",
+      "Nvidia unveils AI servers for SpaceX satellite fleet",
+      "India's parliament expansion bills pass lower house",
+      "UN says Israel and Hezbollah may have committed war crimes in Lebanon",
+      "Russia hits major Kyiv bridge in daytime missile strike",
+      "Over 220 migrants die as boat capsizes off Mauritania",
+      "Maharashtra imposes water ban on construction and vehicle washing"
     ]
   },
   "resources": {
@@ -221,7 +231,10 @@
       "https://huggingface.co/blog/video-trainium3",
       "https://romshark.github.io/ux-immediate-intent/",
       "https://planetscale.com/blog/why-you-shouldnt-do-app-level-sharding",
-      "https://huggingface.co/blog/nvidia/autofa"
+      "https://huggingface.co/blog/nvidia/autofa",
+      "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+      "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "https://latent.space/p/how_google_deepmind_post-trains_gemini_4_melvin_johnson_omar_sanseviero/"
     ]
   },
   "india-match": {
@@ -238,7 +251,8 @@
     ],
     "Dune: Part Three": [
       60,
-      7
+      7,
+      0
     ],
     "King (2026 film)": [
       60
