@@ -170,19 +170,29 @@
       "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+      "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+      "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+      "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+      "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss"
     ],
     "headlines": [
-      "SpaceX plans $19 billion yearly chip launches",
-      "Amazon unveils open‑weight AI model Ergo",
-      "Google plans AI‑driven overhaul of Search",
-      "CISA alerts to widespread AI attacks on US agencies",
-      "Nvidia unveils AI servers for SpaceX satellite fleet",
-      "India's parliament expansion bills pass lower house",
-      "UN says Israel and Hezbollah may have committed war crimes in Lebanon",
-      "Russia hits major Kyiv bridge in daytime missile strike",
-      "Over 220 migrants die as boat capsizes off Mauritania",
-      "Maharashtra imposes water ban on construction and vehicle washing"
+      "OpenAI lifts Cursor cutoff after SpaceX partnership",
+      "Nvidia CEO Jensen Huang testifies on chip diversion to China",
+      "Perplexity AI detects autonomous hacker stealing tokens",
+      "AWS adds Anthropic Claude to on‑prem AI Factories",
+      "Google launches Gemini 4 Live with faster voice response",
+      "German embassy in Kyiv damaged, 25 killed in Russian attacks",
+      "China and North Korea agree to deepen cooperation",
+      "UN warns of famine in Somalia, South Sudan and Sudan",
+      "Japan moves ahead with nuclear‑powered submarine program",
+      "India's election map reform could reshape political balance"
     ]
   },
   "resources": {
@@ -234,7 +244,10 @@
       "https://huggingface.co/blog/nvidia/autofa",
       "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
       "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-      "https://latent.space/p/how_google_deepmind_post-trains_gemini_4_melvin_johnson_omar_sanseviero/"
+      "https://latent.space/p/how_google_deepmind_post-trains_gemini_4_melvin_johnson_omar_sanseviero/",
+      "https://www.joshwcomeau.com/css/bevel-corners/",
+      "https://orlp.net/blog/utf8-dfa/",
+      "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
     ]
   },
   "india-match": {
