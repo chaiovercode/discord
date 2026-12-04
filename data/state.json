@@ -180,19 +180,29 @@
       "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+      "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss"
     ],
     "headlines": [
-      "OpenAI lifts Cursor cutoff after SpaceX partnership",
-      "Nvidia CEO Jensen Huang testifies on chip diversion to China",
-      "Perplexity AI detects autonomous hacker stealing tokens",
-      "AWS adds Anthropic Claude to on‑prem AI Factories",
-      "Google launches Gemini 4 Live with faster voice response",
-      "German embassy in Kyiv damaged, 25 killed in Russian attacks",
-      "China and North Korea agree to deepen cooperation",
-      "UN warns of famine in Somalia, South Sudan and Sudan",
-      "Japan moves ahead with nuclear‑powered submarine program",
-      "India's election map reform could reshape political balance"
+      "US banks shared Social Security numbers with Reddit and X",
+      "OpenAI faces human rights complaint over climate impact",
+      "NSA outlines six steps for post‑quantum cryptography transition",
+      "Amazon bans AI‑enabled toys that teach bondage or knife use",
+      "Qwen4 35B model released, Chinese open‑weight AI contender",
+      "Parliament expansion bills cleared in Lok Sabha",
+      "India says 20 nationals killed in maritime attacks",
+      "Bangladesh presses India to start Ganga water talks",
+      "RBI raises repo rate by 50 basis points",
+      "UN warns strongest El Niño on track for Dec-Jan peak"
     ]
   },
   "resources": {
@@ -247,7 +257,10 @@
       "https://latent.space/p/how_google_deepmind_post-trains_gemini_4_melvin_johnson_omar_sanseviero/",
       "https://www.joshwcomeau.com/css/bevel-corners/",
       "https://orlp.net/blog/utf8-dfa/",
-      "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+      "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "https://blog.master.dev/elastic-stretching-ui-with-css-anchors/",
+      "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "https://latent.space/p/deep_dive_on_grok_bot_1_0/"
     ]
   },
   "india-match": {
