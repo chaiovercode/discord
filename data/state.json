@@ -190,19 +190,29 @@
       "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
       "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-      "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
+      "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss"
     ],
     "headlines": [
-      "US banks shared Social Security numbers with Reddit and X",
-      "OpenAI faces human rights complaint over climate impact",
-      "NSA outlines six steps for post‑quantum cryptography transition",
-      "Amazon bans AI‑enabled toys that teach bondage or knife use",
-      "Qwen4 35B model released, Chinese open‑weight AI contender",
-      "Parliament expansion bills cleared in Lok Sabha",
-      "India says 20 nationals killed in maritime attacks",
-      "Bangladesh presses India to start Ganga water talks",
-      "RBI raises repo rate by 50 basis points",
-      "UN warns strongest El Niño on track for Dec-Jan peak"
+      "Nvidia blames internal leadership in SEC filing amid probe",
+      "TSMC adds $100 billion to Arizona plant expansion",
+      "DoorDash breach exposed data via automated AI tools",
+      "Chrome to drop support for many HTTPS certificates in March",
+      "OpenAI limits independent evaluators in safety pilot",
+      "Fire in Chinese highway tunnel kills 26 people",
+      "Militants attack Pakistan mine, 5 dead, foreign hostages taken",
+      "US pilot rescued after F‑16 downed near Strait of Hormuz",
+      "Delhi air quality reaches hazardous levels, restricting children outdoors",
+      "Two oil tankers catch fire off UAE amid regional attacks"
     ]
   },
   "resources": {
@@ -260,7 +270,10 @@
       "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
       "https://blog.master.dev/elastic-stretching-ui-with-css-anchors/",
       "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
-      "https://latent.space/p/deep_dive_on_grok_bot_1_0/"
+      "https://latent.space/p/deep_dive_on_grok_bot_1_0/",
+      "https://blog.master.dev/a-first-look-at-native-swipe-menus-with-overscroll-area-in-html/",
+      "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+      "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
     ]
   },
   "india-match": {
